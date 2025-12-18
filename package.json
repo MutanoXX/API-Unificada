@@ -1,0 +1,32 @@
+{
+  "name": "unified-dev-tools-api",
+  "version": "1.0.0",
+  "description": "API unificada de ferramentas de desenvolvimento - UUID, JWT, Hash, Base64, Unit Converter, Timestamp, DNS",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2"
+  },
+  "keywords": [
+    "api",
+    "tools",
+    "uuid",
+    "jwt",
+    "hash",
+    "base64",
+    "converter",
+    "timestamp",
+    "dns",
+    "development"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
